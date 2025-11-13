@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  </head>
+     <script>
+      var num = 4544;
+      var origirnal = num;
+      var digits = 0;
+      var temp = num;
+
+      while(temp !=0){
+        digits++;
+        temp = Math.floor(temp/10);
+      }
+
+      var sum =0;
+      temp = num;
+
+      while(temp !=0){
+        var digit = temp %10;
+        sum += Math.pow(digit,digits);
+        temp = Math.floor(temp /10);
+      }
+
+      if(sum == origirnal){
+        document.write("Is armstrong number");
+      }
+      else{
+        document.write("Not armstrong");
+      }
+
+     </script>
+
+
+  </html>

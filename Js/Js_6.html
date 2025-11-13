@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+
+     <script>
+      function matchpass(){
+        if(document.f1.password.value == document.f1.passowrd2.value)
+      {
+        alert("Right");
+
+      }
+      else{
+        alert("Wrong");
+      }
+      }
+
+     </script>
+  </head>
+<body>
+     <form name ="f1">
+      password :
+      <input type="password" name="password">
+      <br>
+      re enter passowrd :
+      <input type="password" name="passowrd2">
+      <br>
+
+      <input type="button" value="submit" onclick="matchpass()">
+     </form>
+</body>
+
+     
+  </html>

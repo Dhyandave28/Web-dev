@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  </head>
+     <script>
+      function printchecked(){
+        var item = document.getElementsByName("acs");
+        var selectedItem ="";
+        for(var i=0; i<item.length;i++){
+          if(items[i].type == "checkbox" && items[i].checked== true)
+          selectedItem += items[i].value+"<br>";
+        }
+        document.write(selectedItem);
+      }
+
+
+
+     </script>
+
+     <body>
+      <input type="checkbox" name = "acs" value="mobile">
+      mobile<br>
+      <input type="checkbox" name="acs" value="tab">
+      tab<br>
+      <input type="checkbox" name="acs" value="laptop">>
+      laptop<br>
+      <input type="checkbox" name="acs" value="Ipod">
+      ipod<br>
+
+      </body>
+<input type="button" onclick="printchecked()" value="print selected items">
+
+  </html>

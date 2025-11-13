@@ -1,0 +1,28 @@
+<!DOCTYPE HTML>
+<html>
+  <head>
+    <title>Website</title>
+  </head>
+  <body>
+    <script>
+      var a = 151;
+      var b=a;
+      var rev = 0;
+
+      for (; a != 0;) {
+        var digit = a % 10;
+        rev = rev * 10 + digit;
+        a = Math.floor(a / 10); // ← this should update 'a', not 'rev'
+      }
+
+      if(b == rev){
+        document.write("It is palindrome");
+      }
+      else{
+        document.write("Not a palindrome")
+      }
+
+      document.write("Reversed number: " + rev);
+    </script>
+  </body>
+</html>
